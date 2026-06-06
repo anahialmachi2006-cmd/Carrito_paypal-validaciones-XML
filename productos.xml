@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE productos SYSTEM "productos.dtd">
+
+<productos>
+
+  <producto id="P1">
+    <nombre>Laptop HP Pavillion</nombre>
+    <descripcion>Procesador Ryzen 5, 16GB RAM, 512GB SSD.</descripcion>
+    <precio>650.00</precio>
+    <stock>8</stock>
+    <imagen>https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=300</imagen>
+  </producto>
+
+  <producto id="P2">
+    <nombre>Audífonos Sony WH-1000XM4</nombre>
+    <descripcion>Cancelación de ruido activa inalámbricos.</descripcion>
+    <precio>250.00</precio>
+    <stock>7</stock>
+    <imagen>https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300</imagen>
+  </producto>
+
+  <producto id="P3">
+    <nombre>Mouse Logi MX Master 3S</nombre>
+    <descripcion>Mouse ergonómico inalámbrico de alta precisión.</descripcion>
+    <precio>100.00</precio>
+    <stock>7</stock>
+    <imagen>https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=300</imagen>
+  </producto>
+
+  <producto id="P4">
+    <nombre>Teclado Mecánico Redragon K552</nombre>
+    <descripcion>Teclado mecánico con iluminación LED y switches de alta durabilidad.</descripcion>
+    <precio>65.00</precio>
+    <stock>10</stock>
+    <imagen>https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=300</imagen>
+</producto>
+
+<producto id="P5">
+    <nombre>Monitor Samsung 24'' Full HD</nombre>
+    <descripcion>Pantalla LED de 24 pulgadas con resolución Full HD y diseño moderno.</descripcion>
+    <precio>180.00</precio>
+    <stock>5</stock>
+    <imagen>https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=300</imagen>
+</producto>
+
+<producto id="P6">
+    <nombre>Audífonos Sony WH-CH520</nombre>
+    <descripcion>Audífonos inalámbricos Bluetooth con sonido de alta calidad y batería de larga duración.</descripcion>
+    <precio>85.00</precio>
+    <stock>8</stock>
+    <imagen>https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300</imagen>
+</producto>
+
+</productos>
